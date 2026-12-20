@@ -1,12 +1,187 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emprendimiento</title>
+    <title>Venta de Audífonos | Sonido Sin Límites</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+
+    <header class="navbar">
+        <div class="logo">VENTA DE <span>AUDÍFONOS</span></div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#beneficios">Calidad</a>
+            <a href="#catalogo">Catálogo</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Nueva Colección 2026</span>
+            <h1>Siente cada frecuencia.<br><span>Domina tu sonido.</span></h1>
+            <p>Audio de alta fidelidad, cancelación de ruido inmersiva y ergonomía superior diseñados para elevar tu música, tus juegos y tu día a día.</p>
+            <div class="hero-buttons">
+                <a href="#catalogo" class="btn-primary">Explorar Modelos</a>
+                <a href="https://wa.me/593967913355?text=Hola,%20me%20interesa%20informaci%C3%B3n%20sobre%20sus%20aud%C3%ADfonos." target="_blank" rel="noopener noreferrer" class="btn-whatsapp-inline">
+                    Pedir por WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glow-circle"></div>
+            <div class="sound-waves">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="features">
+        <div class="feature-card">
+            <div class="icon">🎧</div>
+            <h3>Audio Hi-Fi</h3>
+            <p>Graves profundos y agudos cristalinos calibrados para ofrecer una experiencia de estudio.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">🔋</div>
+            <h3>Batería Extrema</h3>
+            <p>Hasta 40 horas de reproducción continua y carga rápida para que la música nunca se detenga.</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Conexión Instantánea</h3>
+            <p>Emparejamiento ultrarrápido de baja latencia compatible con todos tus dispositivos.</p>
+        </div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+        <h2 class="section-title">Modelos <span>Destacados</span></h2>
+        <div class="product-grid">
+
+            <!-- Tarjeta 1 -->
+            <article class="product-card">
+                <input type="checkbox" id="flip-1" class="flip-toggle" aria-hidden="true">
+                <div class="card-inner">
+                    <!-- Frente -->
+                    <div class="card-front">
+                        <div class="product-badge">Más Vendido</div>
+                        <div class="product-img img-1"></div>
+                        <div class="product-info">
+                            <h3>Pro Studio ANC</h3>
+                            <p>Diadema over-ear con cancelación activa de ruido y almohadillas viscoelásticas.</p>
+                            <div class="product-footer">
+                                <span class="price">Consultar</span>
+                                <label for="flip-1" class="btn-card">Ver detalle</label>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Reverso -->
+                    <div class="card-back img-1">
+                        <div class="card-back-overlay">
+                            <h3>Pro Studio ANC</h3>
+                            <ul class="specs-list">
+                                <li>Cancelación activa de ruido (-42dB)</li>
+                                <li>Drivers de 40mm de alta resolución</li>
+                                <li>Hasta 40 horas de batería continua</li>
+                                <li>Bluetooth 5.3 + cable auxiliar 3.5mm</li>
+                                <li>Carga rápida USB-C (10 min = 5h)</li>
+                            </ul>
+                            <a href="https://wa.me/593967913355?text=Hola,%20quiero%20comprar%20los%20aud%C3%ADfonos%20Pro%20Studio%20ANC" target="_blank" rel="noopener noreferrer" class="btn-buy-back">Pedir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tarjeta 2 -->
+            <article class="product-card">
+                <input type="checkbox" id="flip-2" class="flip-toggle" aria-hidden="true">
+                <div class="card-inner">
+                    <!-- Frente -->
+                    <div class="card-front">
+                        <div class="product-badge">Nuevo</div>
+                        <div class="product-img img-2"></div>
+                        <div class="product-info">
+                            <h3>Pulse Air TWS</h3>
+                            <p>Inalámbricos deportivos resistentes al sudor con estuche de carga magnético.</p>
+                            <div class="product-footer">
+                                <span class="price">Consultar</span>
+                                <label for="flip-2" class="btn-card">Ver detalle</label>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Reverso -->
+                    <div class="card-back img-2">
+                        <div class="card-back-overlay">
+                            <h3>Pulse Air TWS</h3>
+                            <ul class="specs-list">
+                                <li>Resistencia al agua y sudor IPX5</li>
+                                <li>Control táctil inteligente integrado</li>
+                                <li>Estuche compacto con 30h totales</li>
+                                <li>Micrófono dual con reducción ENC</li>
+                                <li>Diseño ultraligero de ajuste seguro</li>
+                            </ul>
+                            <a href="https://wa.me/593967913355?text=Hola,%20quiero%20comprar%20los%20aud%C3%ADfonos%20Pulse%20Air%20TWS" target="_blank" rel="noopener noreferrer" class="btn-buy-back">Pedir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Tarjeta 3 -->
+            <article class="product-card">
+                <input type="checkbox" id="flip-3" class="flip-toggle" aria-hidden="true">
+                <div class="card-inner">
+                    <!-- Frente -->
+                    <div class="card-front">
+                        <div class="product-badge">Gaming</div>
+                        <div class="product-img img-3"></div>
+                        <div class="product-info">
+                            <h3>Apex Bass RGB</h3>
+                            <p>Sonido envolvente 7.1, micrófono con filtro de ruido y baja latencia.</p>
+                            <div class="product-footer">
+                                <span class="price">Consultar</span>
+                                <label for="flip-3" class="btn-card">Ver detalle</label>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Reverso -->
+                    <div class="card-back img-3">
+                        <div class="card-back-overlay">
+                            <h3>Apex Bass RGB</h3>
+                            <ul class="specs-list">
+                                <li>Audio espacial envolvente 7.1</li>
+                                <li>Modo gaming de baja latencia (35ms)</li>
+                                <li>Iluminación RGB dinámica lateral</li>
+                                <li>Micrófono flexible desmontable</li>
+                                <li>Compatible con PC, PS5, Xbox y móvil</li>
+                            </ul>
+                            <a href="https://wa.me/593967913355?text=Hola,%20quiero%20comprar%20los%20aud%C3%ADfonos%20Apex%20Bass%20RGB" target="_blank" rel="noopener noreferrer" class="btn-buy-back">Pedir por WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <blockquote class="motivational-quote">
+                "Cada gran meta empieza con el ritmo adecuado. Sube el volumen a tus sueños, silencia las dudas y haz que tu historia suene inolvidable."
+            </blockquote>
+            <p class="copyright">&copy; 2026 Venta de Audífonos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/593967913355?text=Hola,%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20deseo%20informaci%C3%B3n%20sobre%20sus%20aud%C3%ADfonos." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+            <path d="M16 2a13.94 13.94 0 0 0-12 21.08L2 30l7.12-1.87A14 14 0 1 0 16 2zm0 25.67a11.6 11.6 0 0 1-5.91-1.62l-.42-.25-4.38 1.15 1.17-4.27-.28-.44A11.65 11.65 0 1 1 16 27.67zm6.41-8.71c-.35-.18-2.08-1-2.4-1.15s-.56-.18-.79.18-.91 1.15-1.11 1.38-.41.27-.76.09a9.61 9.61 0 0 1-2.82-1.74 10.6 10.6 0 0 1-1.95-2.43c-.2-.35 0-.54.15-.72s.35-.41.53-.62a2.41 2.41 0 0 0 .35-.59.65.65 0 0 0 0-.62c-.09-.18-.79-1.91-1.09-2.62s-.58-.59-.79-.6h-.67a1.3 1.3 0 0 0-.94.44 3.94 3.94 0 0 0-1.23 2.93 6.86 6.86 0 0 0 1.44 3.63 15.66 15.66 0 0 0 6 5.3c.84.36 1.49.58 2 .74a4.82 4.82 0 0 0 2.21.14 3.61 3.61 0 0 0 2.38-1.67 2.94 2.94 0 0 0 .2-1.67c-.08-.15-.32-.23-.67-.41z"/>
+        </svg>
+    </a>
+
 </body>
 </html>
